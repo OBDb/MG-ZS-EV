@@ -1,0 +1,11 @@
+command_id: 7E3.7EB.22B583
+test_cases:
+- expected_values:
+    ZSEV_DCDC_OUT_A: 0
+  response: 7EB0562B5830000
+- expected_values:
+    ZSEV_DCDC_OUT_A: 25
+  response: 7EB0562B58300FA
+- expected_values:
+    ZSEV_DCDC_OUT_A: 26
+  response: 7EB0562B5830104
