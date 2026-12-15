@@ -1,17 +1,17 @@
 command_id: 7E5.7ED.22B058
 test_cases:
 - expected_values:
-    ZSEV_HVBAT_CELL_V_MAX: 3.818
-  response: 7ED0662B0580EEA0F
+    ZSEV_HVBAT_CELL_V_MAX: 3.689
+  response: 7ED0662B0580E690C
+- expected_values:
+    ZSEV_HVBAT_CELL_V_MAX: 3.703
+  response: 7ED0662B0580E770A
+- expected_values:
+    ZSEV_HVBAT_CELL_V_MAX: 3.822
+  response: 7ED0662B0580EEE5F
 - expected_values:
     ZSEV_HVBAT_CELL_V_MAX: 3.839
   response: 7ED0662B0580EFF0F
 - expected_values:
     ZSEV_HVBAT_CELL_V_MAX: 3.84
   response: 7ED0662B0580F000F
-- expected_values:
-    ZSEV_HVBAT_CELL_V_MAX: 3.917
-  response: 7ED0662B0580F4D0A
-- expected_values:
-    ZSEV_HVBAT_CELL_V_MAX: 3.952
-  response: 7ED0662B0580F705F
