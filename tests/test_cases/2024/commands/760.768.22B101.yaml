@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     ZSEV_ODO_V2: 48128
   response: 7680662B10100BC00
+- expected_values:
+    ZSEV_ODO_V2: 66471
+  response: 7680662B1010103A7

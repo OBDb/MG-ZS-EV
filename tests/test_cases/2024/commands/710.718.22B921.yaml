@@ -15,3 +15,8 @@ test_cases:
   response: |-
     718100962B92100BC00
     71821000000AAAAAAAA
+- expected_values:
+    ZSEV_GWM_ODO: 66471
+  response: |-
+    718100962B9210103A7
+    71821000000AAAAAAAA
