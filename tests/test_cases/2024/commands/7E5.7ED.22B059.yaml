@@ -4,11 +4,14 @@ test_cases:
     ZSEV_HVBAT_CELL_V_MIN: 3.667
   response: 7ED0662B0590E5328
 - expected_values:
-    ZSEV_HVBAT_CELL_V_MIN: 3.812
-  response: 7ED0662B0590EE444
+    ZSEV_HVBAT_CELL_V_MIN: 3.839
+  response: 7ED0662B0590EFF28
 - expected_values:
-    ZSEV_HVBAT_CELL_V_MIN: 3.838
-  response: 7ED0662B0590EFE28
+    ZSEV_HVBAT_CELL_V_MIN: 3.84
+  response: 7ED0662B0590F0028
 - expected_values:
-    ZSEV_HVBAT_CELL_V_MIN: 3.841
-  response: 7ED0662B0590F0128
+    ZSEV_HVBAT_CELL_V_MIN: 3.913
+  response: 7ED0662B0590F4901
+- expected_values:
+    ZSEV_HVBAT_CELL_V_MIN: 3.928
+  response: 7ED0662B0590F5853

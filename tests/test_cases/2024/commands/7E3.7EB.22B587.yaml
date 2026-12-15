@@ -1,0 +1,32 @@
+command_id: 7E3.7EB.22B587
+test_cases:
+- expected_values:
+    ZSEV_DCDC_T_VCU: 24
+  response: 7EB0462B58740
+- expected_values:
+    ZSEV_DCDC_T_VCU: 25
+  response: 7EB0462B58741
+- expected_values:
+    ZSEV_DCDC_T_VCU: 26
+  response: 7EB0462B58742
+- expected_values:
+    ZSEV_DCDC_T_VCU: 27
+  response: 7EB0462B58743
+- expected_values:
+    ZSEV_DCDC_T_VCU: 29
+  response: 7EB0462B58745
+- expected_values:
+    ZSEV_DCDC_T_VCU: 32
+  response: 7EB0462B58748
+- expected_values:
+    ZSEV_DCDC_T_VCU: 33
+  response: 7EB0462B58749
+- expected_values:
+    ZSEV_DCDC_T_VCU: 35
+  response: 7EB0462B5874B
+- expected_values:
+    ZSEV_DCDC_T_VCU: 37
+  response: 7EB0462B5874D
+- expected_values:
+    ZSEV_DCDC_T_VCU: 40
+  response: 7EB0462B58750
