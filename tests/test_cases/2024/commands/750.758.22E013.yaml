@@ -1,8 +1,8 @@
 command_id: 750.758.22E013
 test_cases:
 - expected_values:
-    ZSEV_FACE_OUTLET_T: 14
-  response: 7580562E01301B8
+    ZSEV_FACE_OUTLET_T: 7
+  response: '7580562E0130172'
 - expected_values:
     ZSEV_FACE_OUTLET_T: 21
   response: 7580562E01301FE

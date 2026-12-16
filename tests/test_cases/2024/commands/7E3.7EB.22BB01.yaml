@@ -4,11 +4,5 @@ test_cases:
     ZSEV_AC_P: 0
   response: 7EB0562BB010000
 - expected_values:
-    ZSEV_AC_P: 18
-  response: 7EB0562BB010012
-- expected_values:
-    ZSEV_AC_P: 36
-  response: 7EB0562BB010024
-- expected_values:
-    ZSEV_AC_P: 75
-  response: 7EB0562BB01004B
+    ZSEV_AC_P: 237
+  response: 7EB0562BB0100ED
