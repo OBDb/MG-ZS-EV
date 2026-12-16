@@ -1,0 +1,11 @@
+command_id: 750.758.22E01B
+test_cases:
+- expected_values:
+    ZSEV_AAT_ATC: 21
+  response: 7580562E01B0262
+- expected_values:
+    ZSEV_AAT_ATC: 22
+  response: 7580562E01B026C
+- expected_values:
+    ZSEV_AAT_ATC: 23
+  response: 7580562E01B0276

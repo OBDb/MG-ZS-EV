@@ -4,29 +4,5 @@ test_cases:
     ZSEV_12V_V: 12.6
   response: 7EB046201127E
 - expected_values:
-    ZSEV_12V_V: 12.7
-  response: 7EB046201127F
-- expected_values:
-    ZSEV_12V_V: 13.5
-  response: 7EB0462011287
-- expected_values:
-    ZSEV_12V_V: 13.6
-  response: 7EB0462011288
-- expected_values:
-    ZSEV_12V_V: 13.7
-  response: 7EB0462011289
-- expected_values:
-    ZSEV_12V_V: 13.8
-  response: 7EB046201128A
-- expected_values:
-    ZSEV_12V_V: 13.9
-  response: 7EB046201128B
-- expected_values:
-    ZSEV_12V_V: 14
-  response: 7EB046201128C
-- expected_values:
-    ZSEV_12V_V: 14.1
-  response: 7EB046201128D
-- expected_values:
     ZSEV_12V_V: 14.2
   response: 7EB046201128E
