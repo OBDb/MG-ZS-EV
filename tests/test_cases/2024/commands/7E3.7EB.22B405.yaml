@@ -4,5 +4,5 @@ test_cases:
     ZSEV_MOTOR_T: 25
   response: 7EB0462B40541
 - expected_values:
-    ZSEV_MOTOR_T: 51
-  response: 7EB0462B4055B
+    ZSEV_MOTOR_T: 57
+  response: 7EB0462B40561
