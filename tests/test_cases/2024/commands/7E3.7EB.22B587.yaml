@@ -4,5 +4,5 @@ test_cases:
     ZSEV_DCDC_T_VCU: 24
   response: 7EB0462B58740
 - expected_values:
-    ZSEV_DCDC_T_VCU: 43
-  response: 7EB0462B58753
+    ZSEV_DCDC_T_VCU: 50
+  response: 7EB0462B5875A
