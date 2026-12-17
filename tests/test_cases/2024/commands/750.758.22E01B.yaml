@@ -10,6 +10,9 @@ test_cases:
     ZSEV_AAT_ATC: 23
   response: 7580562E01B0276
 - expected_values:
+    ZSEV_AAT_ATC: 25
+  response: 7580562E01B028A
+- expected_values:
     ZSEV_AAT_ATC: 36
   response: 7580562E01B02F8
 - expected_values:
