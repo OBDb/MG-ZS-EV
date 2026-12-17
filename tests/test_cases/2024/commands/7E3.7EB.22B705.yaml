@@ -1,8 +1,8 @@
 command_id: 7E3.7EB.22B705
 test_cases:
 - expected_values:
-    ZSEV_HVBAT_V_VCU: 355.2
-  response: 7EB0562B7050DE0
+    ZSEV_HVBAT_V_VCU: 343.2
+  response: 7EB0562B7050D68
 - expected_values:
     ZSEV_HVBAT_V_VCU: 358
   response: 7EB0562B7050DFC
