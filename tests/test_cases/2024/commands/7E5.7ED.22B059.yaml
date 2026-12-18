@@ -1,8 +1,11 @@
 command_id: 7E5.7ED.22B059
 test_cases:
 - expected_values:
-    ZSEV_HVBAT_CELL_V_MIN: 3.564
-  response: 7ED0662B0590DEC3D
+    ZSEV_HVBAT_CELL_V_MIN: 3.533
+  response: 7ED0662B0590DCD28
+- expected_values:
+    ZSEV_HVBAT_CELL_V_MIN: 3.584
+  response: 7ED0662B0590E0028
 - expected_values:
     ZSEV_HVBAT_CELL_V_MIN: 3.839
   response: 7ED0662B0590EFF28
