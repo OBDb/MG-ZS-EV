@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ZSEV_HVBAT_ERR: 0
   response: 7ED0462B04700
+- expected_values:
+    ZSEV_HVBAT_ERR: 1
+  response: 7ED0462B04701
