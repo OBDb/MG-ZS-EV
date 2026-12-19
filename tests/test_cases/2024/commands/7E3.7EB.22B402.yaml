@@ -1,8 +1,8 @@
 command_id: 7E3.7EB.22B402
 test_cases:
 - expected_values:
-    ZSEV_MOTOR_RPM: -391
-  response: 7EB0562B4027E78
+    ZSEV_MOTOR_RPM: -548
+  response: 7EB0562B4027DDB
 - expected_values:
     ZSEV_MOTOR_RPM: 0
   response: 7EB0562B4027FFF
@@ -10,5 +10,5 @@ test_cases:
     ZSEV_MOTOR_RPM: 1
   response: 7EB0562B4028000
 - expected_values:
-    ZSEV_MOTOR_RPM: 8206
-  response: 7EB0562B402A00D
+    ZSEV_MOTOR_RPM: 8193
+  response: 7EB0562B402A000
