@@ -4,6 +4,9 @@ test_cases:
     ZSEV_GEAR_RAW: 5
   response: 7EB0462B90005
 - expected_values:
+    ZSEV_GEAR_RAW: 6
+  response: 7EB0462B90006
+- expected_values:
     ZSEV_GEAR_RAW: 7
   response: 7EB0462B90007
 - expected_values:
