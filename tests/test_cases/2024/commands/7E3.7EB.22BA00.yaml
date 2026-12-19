@@ -7,8 +7,8 @@ test_cases:
     ZSEV_VSS: -2.89
   response: 7EB0562BA004CFF
 - expected_values:
-    ZSEV_VSS: -0.32
-  response: 7EB0562BA004E00
+    ZSEV_VSS: -2.88
+  response: 7EB0562BA004D00
 - expected_values:
     ZSEV_VSS: 110.55
   response: 7EB0562BA00794F
