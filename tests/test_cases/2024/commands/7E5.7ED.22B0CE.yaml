@@ -1,8 +1,8 @@
 command_id: 7E5.7ED.22B0CE
 test_cases:
 - expected_values:
-    ZSEV_HVBAT_RANGE_RAW: 926
-  response: 7ED0562B0CE039E
+    ZSEV_HVBAT_RANGE_RAW: 611
+  response: 7ED0562B0CE0263
 - expected_values:
     ZSEV_HVBAT_RANGE_RAW: 1536
   response: 7ED0562B0CE0600
