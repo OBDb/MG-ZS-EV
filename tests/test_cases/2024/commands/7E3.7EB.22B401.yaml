@@ -1,8 +1,8 @@
 command_id: 7E3.7EB.22B401
 test_cases:
 - expected_values:
-    ZSEV_MOTOR_TQ: -810
-  response: 7EB0562B4017CD5
+    ZSEV_MOTOR_TQ: -815
+  response: 7EB0562B4017CD0
 - expected_values:
     ZSEV_MOTOR_TQ: -255
   response: 7EB0562B4017F00

@@ -7,5 +7,5 @@ test_cases:
     ZSEV_BRAKE: 25.4
   response: 7EB0562B12000FE
 - expected_values:
-    ZSEV_BRAKE: 52.5
-  response: 7EB0562B120020D
+    ZSEV_BRAKE: 51.7
+  response: 7EB0562B1200205
