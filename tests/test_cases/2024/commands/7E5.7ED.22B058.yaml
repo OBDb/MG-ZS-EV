@@ -1,8 +1,8 @@
 command_id: 7E5.7ED.22B058
 test_cases:
 - expected_values:
-    ZSEV_HVBAT_CELL_V_MAX: 3.543
-  response: 7ED0662B0580DD70F
+    ZSEV_HVBAT_CELL_V_MAX: 3.508
+  response: 7ED0662B0580DB40F
 - expected_values:
     ZSEV_HVBAT_CELL_V_MAX: 3.583
   response: 7ED0662B0580DFF0C
