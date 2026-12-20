@@ -10,5 +10,5 @@ test_cases:
     ZSEV_MOTOR_TQ: 0
   response: 7EB0562B4017FFF
 - expected_values:
-    ZSEV_MOTOR_TQ: 2070
-  response: 7EB0562B4018815
+    ZSEV_MOTOR_TQ: 2050
+  response: 7EB0562B4018801
