@@ -10,11 +10,11 @@ test_cases:
     ZSEV_HVBAT_CELL_V_MIN: 3.584
   response: 7ED0662B0590E0028
 - expected_values:
-    ZSEV_HVBAT_CELL_V_MIN: 3.84
-  response: 7ED0662B0590F0028
-- expected_values:
     ZSEV_HVBAT_CELL_V_MIN: 3.913
   response: 7ED0662B0590F4901
 - expected_values:
     ZSEV_HVBAT_CELL_V_MIN: 3.928
   response: 7ED0662B0590F5853
+- expected_values:
+    ZSEV_HVBAT_CELL_V_MIN: 4.096
+  response: 7ED0662B059100028
