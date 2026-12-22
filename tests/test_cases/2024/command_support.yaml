@@ -19,7 +19,9 @@ supported_commands_by_ecu:
   "784":
   - 784.78C.22B001
   - 784.78C.22B003
+  - 784.78C.22B00F
   - 784.78C.22B010
+  - 784.78C.22B013
   "7DF":
   - 7DF.0105
   - 7DF.010D
@@ -62,6 +64,7 @@ supported_commands_by_ecu:
   - 7E3.7EB.22BA40
   - 7E3.7EB.22BB01
   - 7E3.7EB.22BB05:ZSEV_AAT
+  - 7E3.7EB.22BB06
   - 7E3.7EB.22BB91
   "7E5":
   - 7E5.7ED.22B001
