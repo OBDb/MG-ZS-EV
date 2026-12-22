@@ -10,5 +10,5 @@ test_cases:
     ZSEV_HVBAT_V_VCU: 383.7
   response: 7EB0562B7050EFD
 - expected_values:
-    ZSEV_HVBAT_V_VCU: 385
-  response: 7EB0562B7050F0A
+    ZSEV_HVBAT_V_VCU: 384.2
+  response: 7EB0562B7050F02
