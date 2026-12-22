@@ -16,5 +16,5 @@ test_cases:
     ZSEV_HVBAT_CELL_V_MAX: 3.975
   response: 7ED0662B0580F8704
 - expected_values:
-    ZSEV_HVBAT_CELL_V_MAX: 4.097
-  response: 7ED0662B058100116
+    ZSEV_HVBAT_CELL_V_MAX: 4.096
+  response: 7ED0662B058100016
