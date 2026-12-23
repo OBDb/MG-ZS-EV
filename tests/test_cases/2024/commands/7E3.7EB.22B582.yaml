@@ -1,8 +1,8 @@
 command_id: 7E3.7EB.22B582
 test_cases:
 - expected_values:
-    ZSEV_DCDC_IN_V: 7
-  response: 7EB0562B5820046
+    ZSEV_DCDC_IN_V: 0
+  response: 7EB0562B5820000
 - expected_values:
     ZSEV_DCDC_IN_V: 358
   response: 7EB0562B5820DFC
