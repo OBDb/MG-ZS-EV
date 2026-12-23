@@ -1,5 +1,8 @@
 command_id: 7E5.7ED.22B052
 test_cases:
 - expected_values:
+    ZSEV_HVBAT_RELAY_P: 0
+  response: 7ED0462B05200
+- expected_values:
     ZSEV_HVBAT_RELAY_P: 1
   response: 7ED0462B05201
