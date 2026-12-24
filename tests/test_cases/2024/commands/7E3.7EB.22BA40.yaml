@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ZSEV_PARK_BRAKE: 1
   response: 7EB0462BA4002
+- expected_values:
+    ZSEV_PARK_BRAKE: 1
+  response: 7EB0462BA4003
