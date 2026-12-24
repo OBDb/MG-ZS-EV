@@ -4,8 +4,8 @@ test_cases:
     ZSEV_BLOWER: 0
   response: 7580562E00F0000
 - expected_values:
-    ZSEV_BLOWER: 508
-  response: 7580562E00F01FC
+    ZSEV_BLOWER: 510
+  response: 7580562E00F01FE
 - expected_values:
     ZSEV_BLOWER: 770
   response: 7580562E00F0302
