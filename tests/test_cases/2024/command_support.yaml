@@ -122,6 +122,8 @@ unsupported_commands_by_ecu:
   "785":
   - 785.78D.22B025
   - 785.78D.22B026
+  "7DF":
+  - 7DF.015A
   "7E0":
   - 7E0.0105:ECT
   - 7E0.010D:VSS
