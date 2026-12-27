@@ -1,0 +1,8 @@
+command_id: 784.78C.22B003|f=2022-
+test_cases:
+- expected_values:
+    ZSEV_AC_CHG_A_MAX: 0
+  response: 78C0462B00300
+- expected_values:
+    ZSEV_AC_CHG_A_MAX: 7.82609
+  response: 78C0462B00312

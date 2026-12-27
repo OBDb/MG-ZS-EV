@@ -1,0 +1,17 @@
+command_id: 7E5.7ED.22B046|f=2021-
+test_cases:
+- expected_values:
+    ZSEV_HVBAT_SOC: 23.5
+  response: 7ED0562B04600EB
+- expected_values:
+    ZSEV_HVBAT_SOC: 25.6
+  response: 7ED0562B0460100
+- expected_values:
+    ZSEV_HVBAT_SOC: 51.1
+  response: 7ED0562B04601FF
+- expected_values:
+    ZSEV_HVBAT_SOC: 88
+  response: 7ED0562B0460370
+- expected_values:
+    ZSEV_HVBAT_SOC: null
+  response: 7ED0562B046FFFE

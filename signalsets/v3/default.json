@@ -48,6 +48,10 @@
   "signals": [
     {"id": "ZSEV_UNLOCKED", "path": "Doors", "fmt": {"bix": 31, "len": 1, "max": 1, "unit": "yesno" }, "name": "Vehicle unlocked"}
   ]},
+{ "hdr": "750", "rax": "758", "cmd": {"22": "B001"}, "freq": 5, "dbgfilter": { "to": 2023 },
+  "signals": [
+    {"id": "ZSEV_AC_SET_T", "path": "Climate", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "celsius" }, "name": "Cabin temperature setting"}
+  ]},
 { "hdr": "750", "rax": "758", "cmd": {"22": "E00F"}, "freq": 10, "dbgfilter": { "to": 2022 },
   "signals": [
     {"id": "ZSEV_BLOWER", "path": "Climate", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Blower speed"}
@@ -68,6 +72,48 @@
   "signals": [
     {"id": "ZSEV_ODO_V2", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
+{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B001"}, "freq": 180, "filter": { "to": 2021 },
+  "signals": [
+    {"id": "ZSEV_HVBAT_CMU01_MINVOLT_GEN1", "path": "Battery.Modules.01", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 01 minimum voltage"},
+    {"id": "ZSEV_HVBAT_CMU01_MAXVOLT_GEN1", "path": "Battery.Modules.01", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 01 maximum voltage"},
+    {"id": "ZSEV_HVBAT_CMU01_MINTEMP_GEN1", "path": "Battery.Modules.01", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 01 minimum temperature"},
+    {"id": "ZSEV_HVBAT_CMU01_MAXTEMP_GEN1", "path": "Battery.Modules.01", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 01 maximum temperature"}
+  ]},
+{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B009"}, "freq": 180, "filter": { "to": 2021 },
+  "signals": [
+    {"id": "ZSEV_HVBAT_CMU02_MINVOLT_GEN1", "path": "Battery.Modules.02", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 02 minimum voltage"},
+    {"id": "ZSEV_HVBAT_CMU02_MAXVOLT_GEN1", "path": "Battery.Modules.02", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 02 maximum voltage"},
+    {"id": "ZSEV_HVBAT_CMU02_MINTEMP_GEN1", "path": "Battery.Modules.02", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 02 minimum temperature"},
+    {"id": "ZSEV_HVBAT_CMU02_MAXTEMP_GEN1", "path": "Battery.Modules.02", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 02 maximum temperature"}
+  ]},
+{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B011"}, "freq": 180, "filter": { "to": 2021 },
+  "signals": [
+    {"id": "ZSEV_HVBAT_CMU03_MINVOLT_GEN1", "path": "Battery.Modules.03", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 03 minimum voltage"},
+    {"id": "ZSEV_HVBAT_CMU03_MAXVOLT_GEN1", "path": "Battery.Modules.03", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 03 maximum voltage"},
+    {"id": "ZSEV_HVBAT_CMU03_MINTEMP_GEN1", "path": "Battery.Modules.03", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 03 minimum temperature"},
+    {"id": "ZSEV_HVBAT_CMU03_MAXTEMP_GEN1", "path": "Battery.Modules.03", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 03 maximum temperature"}
+  ]},
+{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B019"}, "freq": 180, "filter": { "to": 2021 },
+  "signals": [
+    {"id": "ZSEV_HVBAT_CMU04_MINVOLT_GEN1", "path": "Battery.Modules.04", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 04 minimum voltage"},
+    {"id": "ZSEV_HVBAT_CMU04_MAXVOLT_GEN1", "path": "Battery.Modules.04", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 04 maximum voltage"},
+    {"id": "ZSEV_HVBAT_CMU04_MINTEMP_GEN1", "path": "Battery.Modules.04", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 04 minimum temperature"},
+    {"id": "ZSEV_HVBAT_CMU04_MAXTEMP_GEN1", "path": "Battery.Modules.04", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 04 maximum temperature"}
+  ]},
+{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B021"}, "freq": 180, "filter": { "to": 2021 },
+  "signals": [
+    {"id": "ZSEV_HVBAT_CMU05_MINVOLT_GEN1", "path": "Battery.Modules.05", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 05 minimum voltage"},
+    {"id": "ZSEV_HVBAT_CMU05_MAXVOLT_GEN1", "path": "Battery.Modules.05", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 05 maximum voltage"},
+    {"id": "ZSEV_HVBAT_CMU05_MINTEMP_GEN1", "path": "Battery.Modules.05", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 05 minimum temperature"},
+    {"id": "ZSEV_HVBAT_CMU05_MAXTEMP_GEN1", "path": "Battery.Modules.05", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 05 maximum temperature"}
+  ]},
+{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B029"}, "freq": 180, "filter": { "to": 2021 },
+  "signals": [
+    {"id": "ZSEV_HVBAT_CMU06_MINVOLT_GEN1", "path": "Battery.Modules.06", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 06 minimum voltage"},
+    {"id": "ZSEV_HVBAT_CMU06_MAXVOLT_GEN1", "path": "Battery.Modules.06", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 06 maximum voltage"},
+    {"id": "ZSEV_HVBAT_CMU06_MINTEMP_GEN1", "path": "Battery.Modules.06", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 06 minimum temperature"},
+    {"id": "ZSEV_HVBAT_CMU06_MAXTEMP_GEN1", "path": "Battery.Modules.06", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 06 maximum temperature"}
+  ]},
 { "hdr": "781", "rax": "789", "cmd": {"22": "B041"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "to": 2019 },
   "signals": [
     {"id": "ZSEV_HVBAT_BUS_VOLTAGE_GEN1", "path": "Battery.Internal", "fmt": { "len": 16, "max": 1000, "div": 4, "unit": "volts" }, "name": "HV battery bus voltage"}
@@ -79,6 +125,10 @@
 { "hdr": "781", "rax": "789", "cmd": {"22": "B043"}, "freq": 1, "filter": { "to": 2021 }, "dbgfilter": { "to": 2019 },
   "signals": [
     {"id": "ZSEV_HBAT_C", "path": "Battery", "fmt": { "len": 16, "max": 638.375, "min": -1000, "div": 40, "add": -1000, "unit": "amps" }, "name": "High voltage battery current", "suggestedMetric": "tractionBatteryCurrent"}
+  ]},
+{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B045"}, "freq": 60, "filter": { "to": 2021 },
+  "signals": [
+    {"id": "ZSEV_HVBAT_RESISTANCE_GEN1", "path": "Battery.Internal", "fmt": { "len": 16, "max": 8191.5, "div": 2, "nullmax": 8191, "unit": "scalar" }, "name": "Battery internal resistance"}
   ]},
 { "hdr": "781", "rax": "789", "cmd": {"22": "B046"}, "freq": 1, "dbgfilter": { "to": 2019 },
   "signals": [
@@ -125,9 +175,58 @@
   "signals": [
     {"id": "ZSEV_SOH", "path": "Battery", "fmt": { "len": 16, "max": 100, "div": 100, "unit": "percent" }, "name": "State of health", "suggestedMetric": "stateOfHealth"}
   ]},
+{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B0A3"}, "freq": 180, "filter": { "to": 2021 },
+  "signals": [
+    {"id": "ZSEV_HVBAT_CMU07_MINVOLT_GEN1", "path": "Battery.Modules.07", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 07 minimum voltage"},
+    {"id": "ZSEV_HVBAT_CMU07_MAXVOLT_GEN1", "path": "Battery.Modules.07", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 07 maximum voltage"},
+    {"id": "ZSEV_HVBAT_CMU07_MINTEMP_GEN1", "path": "Battery.Modules.07", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 07 minimum temperature"},
+    {"id": "ZSEV_HVBAT_CMU07_MAXTEMP_GEN1", "path": "Battery.Modules.07", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 07 maximum temperature"}
+  ]},
+{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B0AB"}, "freq": 180, "filter": { "to": 2021 },
+  "signals": [
+    {"id": "ZSEV_HVBAT_CMU08_MINVOLT_GEN1", "path": "Battery.Modules.08", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 08 minimum voltage"},
+    {"id": "ZSEV_HVBAT_CMU08_MAXVOLT_GEN1", "path": "Battery.Modules.08", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 08 maximum voltage"},
+    {"id": "ZSEV_HVBAT_CMU08_MINTEMP_GEN1", "path": "Battery.Modules.08", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 08 minimum temperature"},
+    {"id": "ZSEV_HVBAT_CMU08_MAXTEMP_GEN1", "path": "Battery.Modules.08", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 08 maximum temperature"}
+  ]},
+{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B0B3"}, "freq": 180, "filter": { "to": 2021 },
+  "signals": [
+    {"id": "ZSEV_HVBAT_CMU09_MINVOLT_GEN1", "path": "Battery.Modules.09", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 09 minimum voltage"},
+    {"id": "ZSEV_HVBAT_CMU09_MAXVOLT_GEN1", "path": "Battery.Modules.09", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 09 maximum voltage"},
+    {"id": "ZSEV_HVBAT_CMU09_MINTEMP_GEN1", "path": "Battery.Modules.09", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 09 minimum temperature"},
+    {"id": "ZSEV_HVBAT_CMU09_MAXTEMP_GEN1", "path": "Battery.Modules.09", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 09 maximum temperature"}
+  ]},
 { "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B0CE"}, "freq": 10,
   "signals": [
     {"id": "ZSEV_HVBAT_RANGE_RAW_GEN1", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "HV battery range count"}
+  ]},
+{ "hdr": "784", "rax": "78C", "dbg": true, "cmd": {"22": "B001"}, "freq": 5, "filter": { "to": 2021 },
+  "signals": [
+    {"id": "ZSEV_AC_CHG_A_GEN1", "path": "Battery.EVCC", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "amps" }, "name": "Charging current"}
+  ]},
+{ "hdr": "784", "rax": "78C", "cmd": {"22": "B001"}, "freq": 5, "filter": { "from": 2022 }, "dbgfilter": { "to": 2023 },
+  "signals": [
+    {"id": "ZSEV_AC_CHG_A", "path": "Battery.EVCC", "fmt": { "len": 16, "max": 12697, "min": -409.6, "div": 5, "add": -409.6, "unit": "amps" }, "name": "Charging current"}
+  ]},
+{ "hdr": "784", "rax": "78C", "dbg": true, "cmd": {"22": "B003"}, "freq": 60, "filter": { "to": 2021 },
+  "signals": [
+    {"id": "ZSEV_AC_CHG_A_MAX_GEN1", "path": "Battery.EVCC", "fmt": { "len": 8, "max": 63.75, "div": 4, "unit": "amps" }, "name": "Charging current limit"}
+  ]},
+{ "hdr": "784", "rax": "78C", "cmd": {"22": "B003"}, "freq": 60, "filter": { "from": 2022 }, "dbgfilter": { "to": 2023 },
+  "signals": [
+    {"id": "ZSEV_AC_CHG_A_MAX", "path": "Battery.EVCC", "fmt": { "len": 8, "max": 110, "mul": 10, "div": 23, "unit": "amps" }, "name": "Charging current limit"}
+  ]},
+{ "hdr": "784", "rax": "78C", "cmd": {"22": "B00F"}, "freq": 5, "dbgfilter": { "to": 2023 },
+  "signals": [
+    {"id": "ZSEV_AC_CHG_STATUS", "path": "Battery.EVCC", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Charging status code"}
+  ]},
+{ "hdr": "784", "rax": "78C", "dbg": true, "cmd": {"22": "B010"}, "freq": 5, "filter": { "to": 2021 },
+  "signals": [
+    {"id": "ZSEV_AC_CHG_V_GEN1", "path": "Battery.EVCC", "fmt": { "len": 16, "max": 675, "div": 97, "unit": "volts" }, "name": "Charging voltage"}
+  ]},
+{ "hdr": "784", "rax": "78C", "cmd": {"22": "B010"}, "freq": 5, "filter": { "from": 2022 }, "dbgfilter": { "to": 2023 },
+  "signals": [
+    {"id": "ZSEV_AC_CHG_V", "path": "Battery.EVCC", "fmt": { "len": 16, "max": 704, "div": 93, "nullmax": 352, "unit": "volts" }, "name": "Charging voltage"}
   ]},
 { "hdr": "785", "rax": "78D", "dbg": true, "cmd": {"22": "B025"}, "freq": 10,
   "signals": [
@@ -242,6 +341,10 @@
   "signals": [
     {"id": "ZSEV_RAD_FAN", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Radiator fan state"}
   ]},
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "E101"}, "freq": 30,
+  "signals": [
+    {"id": "ZSEV_ODO_VCU", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer, vehicle control unit", "suggestedMetric": "odometer"}
+  ]},
 { "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "B001"}, "freq": 180, "filter": { "from": 2021 },
   "signals": [
     {"id": "ZSEV_EVCC_CURRENT", "path": "Battery.EVCC", "fmt": { "len": 16, "max": 250, "mul": 0.2, "add": -409.6, "unit": "amps" }, "name": "Current"}
@@ -315,6 +418,10 @@
 { "hdr": "7E5", "rax": "7ED", "cmd": {"22": "B045"}, "freq": 60, "filter": { "from": 2021 }, "dbgfilter": { "to": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_RESISTANCE", "path": "Battery.Internal", "fmt": { "len": 16, "max": 32767.5, "mul": 0.5, "unit": "scalar" }, "name": "HV battery internal resistance"}
+  ]},
+{ "hdr": "7E5", "rax": "7ED", "cmd": {"22": "B046"}, "freq": 5, "filter": { "from": 2021 }, "dbgfilter": { "to": 2021 },
+  "signals": [
+    {"id": "ZSEV_HVBAT_SOC", "path": "Battery", "fmt": { "len": 16, "max": 100.1, "div": 10, "nullmax": 100.1, "unit": "percent" }, "name": "High voltage battery charge", "suggestedMetric": "stateOfCharge"}
   ]},
 { "hdr": "7E5", "rax": "7ED", "cmd": {"22": "B047"}, "freq": 10, "dbgfilter": { "to": 2022 },
   "signals": [
@@ -486,5 +593,11 @@
     {"id": "ZSEV_HVBAT_CMU24_MINTEMP", "path": "Battery.Modules.24", "fmt": {"bix": 32, "len": 8,  "max": 150, "mul": 0.5,    "add": -40, "unit": "celsius" }, "name": "HV battery module 24 min temperature"},
     {"id": "ZSEV_HVBAT_CMU24_MAXTEMP", "path": "Battery.Modules.24", "fmt": {"bix": 40, "len": 8,  "max": 150, "mul": 0.5,    "add": -40, "unit": "celsius" }, "name": "HV battery module 24 max temperature"}
   ]}
+],
+"signalGroups": [
+  {"id": "ZSEV_HVBAT_CMU_MAXTEMP_GEN1", "path": "Battery.Modules", "matchingRegex": "ZSEV_HVBAT_(CMU\\d+)_MAXTEMP_GEN1", "name": "HV battery pack max temperature, first generation"},
+  {"id": "ZSEV_HVBAT_CMU_MAXVOLT_GEN1", "path": "Battery.Modules", "matchingRegex": "ZSEV_HVBAT_(CMU\\d+)_MAXVOLT_GEN1", "name": "HV battery pack max voltage, first generation"},
+  {"id": "ZSEV_HVBAT_CMU_MINTEMP_GEN1", "path": "Battery.Modules", "matchingRegex": "ZSEV_HVBAT_(CMU\\d+)_MINTEMP_GEN1", "name": "HV battery pack min temperature, first generation"},
+  {"id": "ZSEV_HVBAT_CMU_MINVOLT_GEN1", "path": "Battery.Modules", "matchingRegex": "ZSEV_HVBAT_(CMU\\d+)_MINVOLT_GEN1", "name": "HV battery pack min voltage, first generation"}
 ]
 }

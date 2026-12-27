@@ -1,0 +1,17 @@
+command_id: 784.78C.22B001|f=2022-
+test_cases:
+- expected_values:
+    ZSEV_AC_CHG_A: -0.2
+  response: 78C0562B00107FF
+- expected_values:
+    ZSEV_AC_CHG_A: 8
+  response: 78C0562B0010828
+- expected_values:
+    ZSEV_AC_CHG_A: 8.4
+  response: 78C0562B001082A
+- expected_values:
+    ZSEV_AC_CHG_A: 8.6
+  response: 78C0562B001082B
+- expected_values:
+    ZSEV_AC_CHG_A: 9.2
+  response: 78C0562B001082E
