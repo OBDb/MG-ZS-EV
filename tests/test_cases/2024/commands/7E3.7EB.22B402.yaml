@@ -7,8 +7,8 @@ test_cases:
     ZSEV_MOTOR_RPM: -256
   response: 7EB0562B4027EFF
 - expected_values:
-    ZSEV_MOTOR_RPM: 1
-  response: 7EB0562B4028000
+    ZSEV_MOTOR_RPM: -255
+  response: 7EB0562B4027F00
 - expected_values:
     ZSEV_MOTOR_RPM: 8193
   response: 7EB0562B402A000
