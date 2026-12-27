@@ -1,8 +1,8 @@
 command_id: 7E3.7EB.220112
 test_cases:
 - expected_values:
-    ZSEV_12V_V: 12.5
-  response: 7EB046201127D
+    ZSEV_12V_V: 12.3
+  response: 7EB046201127B
 - expected_values:
     ZSEV_12V_V: 14.2
   response: 7EB046201128E
