@@ -10,6 +10,6 @@ generations:
     
   - name: "First Generation Facelift"
     start_year: 2021
-    end_year: present
+    end_year: null
     description: "Facelifted MG ZS EV introduced in late 2021 with updated styling, larger 72.6 kWh battery (and 51 kWh LFP option in some markets), and new trim levels. Features redesigned front fascia, updated interior with 10.1-inch infotainment screen, and enhanced autonomous safety features."
     wikipedia_section: "MG EZS / ZS EV"

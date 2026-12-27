@@ -1,0 +1,11 @@
+command_id: 781.789.22B048|f=-2020
+test_cases:
+- expected_values:
+    ZSEV_HVBAT_STATE: STANDBY
+  response: 7890462B04801
+- expected_values:
+    ZSEV_HVBAT_STATE: 'ON'
+  response: 7890462B04803
+- expected_values:
+    ZSEV_HVBAT_STATE: CHARGING_AC
+  response: 7890462B04806
