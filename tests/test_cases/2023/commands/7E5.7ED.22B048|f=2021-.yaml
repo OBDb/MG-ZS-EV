@@ -1,8 +1,11 @@
 command_id: 7E5.7ED.22B048|f=2021-
 test_cases:
 - expected_values:
-    ZSEV_HVBAT_CHARGING: 0
-  response: 7ED0462B04800
+    ZSEV_HVBAT_STATE_7E5: STANDBY
+  response: 7ED0462B04801
 - expected_values:
-    ZSEV_HVBAT_CHARGING: 0
-  response: 7ED0462B0480C
+    ZSEV_HVBAT_STATE_7E5: 'ON'
+  response: 7ED0462B04803
+- expected_values:
+    ZSEV_HVBAT_STATE_7E5: CHARGING_AC
+  response: 7ED0462B04806
