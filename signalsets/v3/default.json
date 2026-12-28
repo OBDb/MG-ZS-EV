@@ -355,7 +355,7 @@
   ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "B003"}, "freq": 180, "filter": { "from": 2021 }, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
-    {"id": "ZSEV_EVCC_MAX_CURRENT", "path": "Battery.EVCC", "fmt": { "len": 8, "max": 110.869565, "mul": 0.434782609, "unit": "amps" }, "name": "Max Current"}
+    {"id": "ZSEV_EVCC_MAX_CURRENT", "path": "Battery.EVCC", "fmt": { "len": 8, "max": 110.8696, "mul": 0.434782609, "unit": "amps" }, "name": "Max Current"}
   ]},
 { "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "B00F"}, "freq": 4, "filter": { "from": 2021 },
   "signals": [
@@ -363,7 +363,7 @@
   ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "B010"}, "freq": 4, "filter": { "from": 2021 }, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
-    {"id": "ZSEV_EVCC_VOLTAGE", "path": "Battery.EVCC", "fmt": { "len": 16, "max": 675.618553, "mul": 0.0103092783, "unit": "volts" }, "name": "Voltage"}
+    {"id": "ZSEV_EVCC_VOLTAGE", "path": "Battery.EVCC", "fmt": { "len": 16, "max": 675.6186, "mul": 0.0103092783, "unit": "volts" }, "name": "Voltage"}
   ]},
 { "hdr": "7E5", "rax": "7ED", "cmd": {"22": "B001"}, "freq": 180, "dbgfilter": { "to": 2022, "from": 2025 },
   "signals": [
