@@ -1,0 +1,17 @@
+command_id: 7E3.7EB.22B587
+test_cases:
+- expected_values:
+    ZSEV_DCDC_T_VCU: 11
+  response: 7EB0462B58733
+- expected_values:
+    ZSEV_DCDC_T_VCU: 12
+  response: 7EB0462B58734
+- expected_values:
+    ZSEV_DCDC_T_VCU: 13
+  response: 7EB0462B58735
+- expected_values:
+    ZSEV_DCDC_T_VCU: 14
+  response: 7EB0462B58736
+- expected_values:
+    ZSEV_DCDC_T_VCU: 15
+  response: 7EB0462B58737

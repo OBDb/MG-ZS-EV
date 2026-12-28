@@ -1,0 +1,14 @@
+command_id: 785.78D.22B026
+test_cases:
+- expected_values:
+    ZSEV_DCDC_T: 12
+  response: 78D0562B0260034
+- expected_values:
+    ZSEV_DCDC_T: 13
+  response: 78D0562B0260035
+- expected_values:
+    ZSEV_DCDC_T: 14
+  response: 78D0562B0260036
+- expected_values:
+    ZSEV_DCDC_T: 15
+  response: 78D0562B0260037

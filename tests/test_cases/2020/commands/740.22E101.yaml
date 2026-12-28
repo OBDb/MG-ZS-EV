@@ -1,0 +1,8 @@
+command_id: '740.22E101'
+test_cases:
+- expected_values:
+    ZSEV_BCM_ODO: 135525
+  response: '7480662E101021165'
+- expected_values:
+    ZSEV_BCM_ODO: 135565
+  response: 7480662E10102118D

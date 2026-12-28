@@ -1,0 +1,11 @@
+command_id: 781.789.22B058
+test_cases:
+- expected_values:
+    ZSEV_HVBAT_CELL_V_MAX_GEN1: 3.555
+  response: 7890662B0580DE3FF
+- expected_values:
+    ZSEV_HVBAT_CELL_V_MAX_GEN1: 3.582
+  response: 7890662B0580DFEFF
+- expected_values:
+    ZSEV_HVBAT_CELL_V_MAX_GEN1: 3.587
+  response: 7890662B0580E03FF
