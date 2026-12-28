@@ -1,0 +1,14 @@
+command_id: 781.789.22B0CE
+test_cases:
+- expected_values:
+    ZSEV_HVBAT_RANGE_RAW_GEN1: 577
+  response: 7890562B0CE0241
+- expected_values:
+    ZSEV_HVBAT_RANGE_RAW_GEN1: 756
+  response: 7890562B0CE02F4
+- expected_values:
+    ZSEV_HVBAT_RANGE_RAW_GEN1: 769
+  response: 7890562B0CE0301
+- expected_values:
+    ZSEV_HVBAT_RANGE_RAW_GEN1: 1027
+  response: 7890562B0CE0403

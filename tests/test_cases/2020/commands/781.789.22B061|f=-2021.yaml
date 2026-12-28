@@ -7,6 +7,9 @@ test_cases:
     ZSEV_SOH: 92.18
   response: 7890562B0612402
 - expected_values:
+    ZSEV_SOH: 94.42
+  response: 7890562B06124E2
+- expected_values:
     ZSEV_SOH: 96.22
   response: 7890562B0612596
 - expected_values:

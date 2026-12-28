@@ -1,0 +1,11 @@
+command_id: 781.789.22B045|f=-2021
+test_cases:
+- expected_values:
+    ZSEV_HVBAT_RESISTANCE_GEN1: 3172.5
+  response: 7890562B04518C9
+- expected_values:
+    ZSEV_HVBAT_RESISTANCE_GEN1: 3322.5
+  response: 7890562B04519F5
+- expected_values:
+    ZSEV_HVBAT_RESISTANCE_GEN1: 3330
+  response: 7890562B0451A04

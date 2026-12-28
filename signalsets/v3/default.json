@@ -25,7 +25,7 @@
     {"id": "ZSEV_TT_RR", "path": "Tires", "fmt": {"bix": 16, "len": 8, "max": 127.5, "div": 2, "unit": "celsius" }, "name": "Rear right tire temperature",  "suggestedMetric": "rearRightTireTemperature"},
     {"id": "ZSEV_TT_RL", "path": "Tires", "fmt": {"bix": 24, "len": 8, "max": 127.5, "div": 2, "unit": "celsius" }, "name": "Rear left tire temperature",   "suggestedMetric": "rearLeftTireTemperature"}
   ]},
-{ "hdr": "740", "cmd": {"22": "E101"}, "freq": 30, "dbgfilter": { "to": 2022, "from": 2024 },
+{ "hdr": "740", "cmd": {"22": "E101"}, "freq": 30, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2024 },
   "signals": [
     {"id": "ZSEV_BCM_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer, body control module"}
   ]},
@@ -40,7 +40,7 @@
     {"id": "ZSEV_BCM_TT_RL", "path": "Tires", "fmt": {"bix": 48, "len": 8, "max": 195, "min": -60,           "add": -60, "unit": "celsius"    }, "name": "Rear left tire temperature",   "suggestedMetric": "rearLeftTireTemperature"},
     {"id": "ZSEV_BCM_TT_RR", "path": "Tires", "fmt": {"bix": 56, "len": 8, "max": 195, "min": -60,           "add": -60, "unit": "celsius"    }, "name": "Rear right tire temperature",  "suggestedMetric": "rearRightTireTemperature"}
   ]},
-{ "hdr": "740", "rax": "748", "cmd": {"22": "D117"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2024 },
+{ "hdr": "740", "rax": "748", "cmd": {"22": "D117"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2024 },
   "signals": [
     {"id": "ZSEV_DRL", "path": "Lights", "fmt": { "len": 1, "max": 1, "unit": "offon" }, "name": "Headlights on"}
   ]},
@@ -48,23 +48,23 @@
   "signals": [
     {"id": "ZSEV_UNLOCKED", "path": "Doors", "fmt": {"bix": 31, "len": 1, "max": 1, "unit": "yesno" }, "name": "Vehicle unlocked"}
   ]},
-{ "hdr": "750", "rax": "758", "cmd": {"22": "B001"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
+{ "hdr": "750", "rax": "758", "cmd": {"22": "B001"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "ZSEV_AC_SET_T", "path": "Climate", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "celsius" }, "name": "Cabin temperature setting"}
   ]},
-{ "hdr": "750", "rax": "758", "cmd": {"22": "E00F"}, "freq": 10, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "750", "rax": "758", "cmd": {"22": "E00F"}, "freq": 10, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_BLOWER", "path": "Climate", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Blower speed"}
   ]},
-{ "hdr": "750", "rax": "758", "cmd": {"22": "E013"}, "freq": 10, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "750", "rax": "758", "cmd": {"22": "E013"}, "freq": 10, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_FACE_OUTLET_T", "path": "Climate", "fmt": { "len": 16, "max": 6523.5, "min": -30, "div": 10, "add": -30, "unit": "celsius" }, "name": "Face vent outlet temperature"}
   ]},
-{ "hdr": "750", "rax": "758", "cmd": {"22": "E01B"}, "freq": 10, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "750", "rax": "758", "cmd": {"22": "E01B"}, "freq": 10, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_AAT_ATC", "path": "Climate", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Ambient temperature, climate control"}
   ]},
-{ "hdr": "750", "rax": "758", "cmd": {"22": "E01C"}, "freq": 10, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "750", "rax": "758", "cmd": {"22": "E01C"}, "freq": 10, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_PTC_T", "path": "Climate", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Cabin heater temperature"}
   ]},
@@ -72,42 +72,42 @@
   "signals": [
     {"id": "ZSEV_ODO_V2", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B001"}, "freq": 180, "filter": { "to": 2021 },
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B001"}, "freq": 180, "filter": { "to": 2021 }, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_CMU01_MINVOLT_GEN1", "path": "Battery.Modules.01", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 01 minimum voltage"},
     {"id": "ZSEV_HVBAT_CMU01_MAXVOLT_GEN1", "path": "Battery.Modules.01", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 01 maximum voltage"},
     {"id": "ZSEV_HVBAT_CMU01_MINTEMP_GEN1", "path": "Battery.Modules.01", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 01 minimum temperature"},
     {"id": "ZSEV_HVBAT_CMU01_MAXTEMP_GEN1", "path": "Battery.Modules.01", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 01 maximum temperature"}
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B009"}, "freq": 180, "filter": { "to": 2021 },
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B009"}, "freq": 180, "filter": { "to": 2021 }, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_CMU02_MINVOLT_GEN1", "path": "Battery.Modules.02", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 02 minimum voltage"},
     {"id": "ZSEV_HVBAT_CMU02_MAXVOLT_GEN1", "path": "Battery.Modules.02", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 02 maximum voltage"},
     {"id": "ZSEV_HVBAT_CMU02_MINTEMP_GEN1", "path": "Battery.Modules.02", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 02 minimum temperature"},
     {"id": "ZSEV_HVBAT_CMU02_MAXTEMP_GEN1", "path": "Battery.Modules.02", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 02 maximum temperature"}
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B011"}, "freq": 180, "filter": { "to": 2021 },
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B011"}, "freq": 180, "filter": { "to": 2021 }, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_CMU03_MINVOLT_GEN1", "path": "Battery.Modules.03", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 03 minimum voltage"},
     {"id": "ZSEV_HVBAT_CMU03_MAXVOLT_GEN1", "path": "Battery.Modules.03", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 03 maximum voltage"},
     {"id": "ZSEV_HVBAT_CMU03_MINTEMP_GEN1", "path": "Battery.Modules.03", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 03 minimum temperature"},
     {"id": "ZSEV_HVBAT_CMU03_MAXTEMP_GEN1", "path": "Battery.Modules.03", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 03 maximum temperature"}
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B019"}, "freq": 180, "filter": { "to": 2021 },
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B019"}, "freq": 180, "filter": { "to": 2021 }, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_CMU04_MINVOLT_GEN1", "path": "Battery.Modules.04", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 04 minimum voltage"},
     {"id": "ZSEV_HVBAT_CMU04_MAXVOLT_GEN1", "path": "Battery.Modules.04", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 04 maximum voltage"},
     {"id": "ZSEV_HVBAT_CMU04_MINTEMP_GEN1", "path": "Battery.Modules.04", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 04 minimum temperature"},
     {"id": "ZSEV_HVBAT_CMU04_MAXTEMP_GEN1", "path": "Battery.Modules.04", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 04 maximum temperature"}
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B021"}, "freq": 180, "filter": { "to": 2021 },
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B021"}, "freq": 180, "filter": { "to": 2021 }, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_CMU05_MINVOLT_GEN1", "path": "Battery.Modules.05", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 05 minimum voltage"},
     {"id": "ZSEV_HVBAT_CMU05_MAXVOLT_GEN1", "path": "Battery.Modules.05", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 05 maximum voltage"},
     {"id": "ZSEV_HVBAT_CMU05_MINTEMP_GEN1", "path": "Battery.Modules.05", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 05 minimum temperature"},
     {"id": "ZSEV_HVBAT_CMU05_MAXTEMP_GEN1", "path": "Battery.Modules.05", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 05 maximum temperature"}
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B029"}, "freq": 180, "filter": { "to": 2021 },
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B029"}, "freq": 180, "filter": { "to": 2021 }, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_CMU06_MINVOLT_GEN1", "path": "Battery.Modules.06", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 06 minimum voltage"},
     {"id": "ZSEV_HVBAT_CMU06_MAXVOLT_GEN1", "path": "Battery.Modules.06", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 06 maximum voltage"},
@@ -126,7 +126,7 @@
   "signals": [
     {"id": "ZSEV_HBAT_C", "path": "Battery", "fmt": { "len": 16, "max": 638.375, "min": -1000, "div": 40, "add": -1000, "unit": "amps" }, "name": "High voltage battery current", "suggestedMetric": "tractionBatteryCurrent"}
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B045"}, "freq": 60, "filter": { "to": 2021 },
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B045"}, "freq": 60, "filter": { "to": 2021 }, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_RESISTANCE_GEN1", "path": "Battery.Internal", "fmt": { "len": 16, "max": 8191.5, "div": 2, "nullmax": 8191, "unit": "scalar" }, "name": "Battery internal resistance"}
   ]},
@@ -134,7 +134,7 @@
   "signals": [
     {"id": "ZSEV_SOC", "path": "Battery", "fmt": { "len": 16, "max": 100, "div": 10, "unit": "percent" }, "name": "State of charge", "suggestedMetric": "stateOfCharge"}
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B047"}, "freq": 10,
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B047"}, "freq": 10, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_ERR_GEN1", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "HV battery error code"}
   ]},
@@ -147,15 +147,15 @@
         }}
     }
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B049"}, "freq": 10,
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B049"}, "freq": 10, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_RELAY_B_GEN1", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "HV battery main relay B state"}
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B04A"}, "freq": 10,
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B04A"}, "freq": 10, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_RELAY_G_GEN1", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "HV battery main relay G state"}
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B052"}, "freq": 10,
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B052"}, "freq": 10, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_RELAY_P_GEN1", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "HV battery main relay P state"}
   ]},
@@ -163,11 +163,11 @@
   "signals": [
     {"id": "ZSEV_HVBAT_TEMP_GEN1", "path": "Battery", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "HV battery temperature"}
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B058"}, "freq": 5,
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B058"}, "freq": 5, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_CELL_V_MAX_GEN1", "path": "Battery", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "Highest cell voltage"}
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B059"}, "freq": 5,
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B059"}, "freq": 5, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_CELL_V_MIN_GEN1", "path": "Battery", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "Lowest cell voltage"}
   ]},
@@ -179,28 +179,28 @@
   "signals": [
     {"id": "ZSEV_SOH", "path": "Battery", "fmt": { "len": 16, "max": 100, "div": 100, "unit": "percent" }, "name": "State of health", "suggestedMetric": "stateOfHealth"}
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B0A3"}, "freq": 180, "filter": { "to": 2021 },
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B0A3"}, "freq": 180, "filter": { "to": 2021 }, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_CMU07_MINVOLT_GEN1", "path": "Battery.Modules.07", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 07 minimum voltage"},
     {"id": "ZSEV_HVBAT_CMU07_MAXVOLT_GEN1", "path": "Battery.Modules.07", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 07 maximum voltage"},
     {"id": "ZSEV_HVBAT_CMU07_MINTEMP_GEN1", "path": "Battery.Modules.07", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 07 minimum temperature"},
     {"id": "ZSEV_HVBAT_CMU07_MAXTEMP_GEN1", "path": "Battery.Modules.07", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 07 maximum temperature"}
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B0AB"}, "freq": 180, "filter": { "to": 2021 },
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B0AB"}, "freq": 180, "filter": { "to": 2021 }, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_CMU08_MINVOLT_GEN1", "path": "Battery.Modules.08", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 08 minimum voltage"},
     {"id": "ZSEV_HVBAT_CMU08_MAXVOLT_GEN1", "path": "Battery.Modules.08", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 08 maximum voltage"},
     {"id": "ZSEV_HVBAT_CMU08_MINTEMP_GEN1", "path": "Battery.Modules.08", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 08 minimum temperature"},
     {"id": "ZSEV_HVBAT_CMU08_MAXTEMP_GEN1", "path": "Battery.Modules.08", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 08 maximum temperature"}
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B0B3"}, "freq": 180, "filter": { "to": 2021 },
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B0B3"}, "freq": 180, "filter": { "to": 2021 }, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_CMU09_MINVOLT_GEN1", "path": "Battery.Modules.09", "fmt": {           "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 09 minimum voltage"},
     {"id": "ZSEV_HVBAT_CMU09_MAXVOLT_GEN1", "path": "Battery.Modules.09", "fmt": {"bix": 16, "len": 16, "max": 10,               "div": 2000, "add": 1,   "unit": "volts"   }, "name": "Battery module 09 maximum voltage"},
     {"id": "ZSEV_HVBAT_CMU09_MINTEMP_GEN1", "path": "Battery.Modules.09", "fmt": {"bix": 32, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 09 minimum temperature"},
     {"id": "ZSEV_HVBAT_CMU09_MAXTEMP_GEN1", "path": "Battery.Modules.09", "fmt": {"bix": 40, "len": 8,  "max": 87.5, "min": -40, "div": 2,    "add": -40, "unit": "celsius" }, "name": "Battery module 09 maximum temperature"}
   ]},
-{ "hdr": "781", "rax": "789", "dbg": true, "cmd": {"22": "B0CE"}, "freq": 10,
+{ "hdr": "781", "rax": "789", "cmd": {"22": "B0CE"}, "freq": 10, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_HVBAT_RANGE_RAW_GEN1", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "HV battery range count"}
   ]},
@@ -232,11 +232,11 @@
   "signals": [
     {"id": "ZSEV_AC_CHG_V", "path": "Battery.EVCC", "fmt": { "len": 16, "max": 704, "div": 93, "nullmax": 352, "unit": "volts" }, "name": "Charging voltage"}
   ]},
-{ "hdr": "785", "rax": "78D", "dbg": true, "cmd": {"22": "B025"}, "freq": 10,
+{ "hdr": "785", "rax": "78D", "cmd": {"22": "B025"}, "freq": 10, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_DCDC_LOAD", "path": "Electrical", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "percent" }, "name": "DC/DC converter load"}
   ]},
-{ "hdr": "785", "rax": "78D", "dbg": true, "cmd": {"22": "B026"}, "freq": 10,
+{ "hdr": "785", "rax": "78D", "cmd": {"22": "B026"}, "freq": 10, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_DCDC_T", "path": "Electrical", "fmt": { "len": 16, "max": 65495, "min": -40, "add": -40, "unit": "celsius" }, "name": "DC/DC converter temperature"}
   ]},
@@ -249,75 +249,75 @@
     {"id": "ZSEV_DOOR_PASSENGER", "path": "Doors", "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "yesno" }, "name": "Door open, passenger"},
     {"id": "ZSEV_DOOR_DRIVER",    "path": "Doors", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "yesno" }, "name": "Door open, driver"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "0112"}, "freq": 10, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "0112"}, "freq": 10, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_12V_V", "path": "Electrical", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "12V supply voltage", "suggestedMetric": "starterBatteryVoltage"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B120"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B120"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_BRAKE", "path": "Control", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "percent" }, "name": "Brake pedal"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B18C"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B18C"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_IGN", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Ignition state"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B309"}, "freq": 10, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B309"}, "freq": 10, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_MOTOR_COOLANT_T", "path": "Drivetrain", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Motor coolant temperature"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B401"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B401"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_MOTOR_TQ", "path": "Drivetrain", "fmt": { "len": 16, "max": 32768, "min": -32767, "add": -32767, "unit": "newtonMeters" }, "name": "Motor torque"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B402"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B402"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_MOTOR_RPM", "path": "Drivetrain", "fmt": { "len": 16, "max": 32768, "min": -32767, "add": -32767, "unit": "rpm" }, "name": "Motor speed"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B405"}, "freq": 10, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B405"}, "freq": 10, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_MOTOR_T", "path": "Drivetrain", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Motor temperature"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B580"}, "freq": 10, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B580"}, "freq": 10, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_DCDC_MODE", "path": "Electrical", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "DC/DC converter mode"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B581"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B581"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_DCDC_IN_A", "path": "Electrical", "fmt": { "len": 16, "max": 3276.8, "min": -3276.7, "div": 10, "add": -3276.7, "unit": "amps" }, "name": "DC/DC converter input current"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B582"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B582"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_DCDC_IN_V", "path": "Electrical", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "volts" }, "name": "DC/DC converter input voltage"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B583"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B583"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_DCDC_OUT_A", "path": "Electrical", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "amps" }, "name": "DC/DC converter output current"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B584"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B584"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_DCDC_OUT_V", "path": "Electrical", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "volts" }, "name": "DC/DC converter output voltage"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B587"}, "freq": 10, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B587"}, "freq": 10, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_DCDC_T_VCU", "path": "Electrical", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "DC/DC converter temperature, vehicle control unit"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B703"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B703"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_HV_CONTACTOR", "path": "Battery", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "noyes" }, "name": "HV contactor closed"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B705"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B705"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_HVBAT_V_VCU", "path": "Battery", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "volts" }, "name": "HV battery voltage, vehicle control unit"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B712"}, "freq": 10, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B712"}, "freq": 10, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_CHG_A_LIMIT", "path": "Battery", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "amps" }, "name": "Charge current limit"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B71B"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B71B"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_CHG_CONNECTED", "path": "Battery", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "noyes" }, "name": "Charger connected", "suggestedMetric": "pluggedIn"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B900"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "B900"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_GEAR_RAW", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear selector code"}
   ]},
@@ -325,11 +325,11 @@
   "signals": [
     {"id": "ZSEV_VSS", "path": "Movement", "fmt": { "len": 16, "max": 455.35, "min": -200, "div": 100, "add": -200, "unit": "kilometersPerHour" }, "name": "Vehicle reported speed", "suggestedMetric": "speed"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "BA40"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "BA40"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_PARK_BRAKE", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Parking brake state"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "BB01"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "BB01"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_AC_P", "path": "Climate", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "A/C power"}
   ]},
@@ -337,15 +337,15 @@
   "signals": [
     {"id": "ZSEV_AAT", "path": "Climate", "fmt": { "len": 8, "max": 80, "min": -40, "add": -40, "unit": "celsius" }, "name": "External temperature"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "BB06"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "BB06"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_HOOD", "path": "Doors", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "noyes" }, "name": "Hood open"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "BB91"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2025 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "BB91"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "ZSEV_RAD_FAN", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Radiator fan state"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"22": "E101"}, "freq": 30,
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"22": "E101"}, "freq": 30, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_ODO_VCU", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer, vehicle control unit", "suggestedMetric": "odometer"}
   ]},

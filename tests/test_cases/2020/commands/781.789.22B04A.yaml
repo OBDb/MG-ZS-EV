@@ -1,0 +1,5 @@
+command_id: 781.789.22B04A
+test_cases:
+- expected_values:
+    ZSEV_HVBAT_RELAY_G_GEN1: 1
+  response: 7890462B04A01

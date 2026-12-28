@@ -1,0 +1,5 @@
+command_id: 750.758.22B001
+test_cases:
+- expected_values:
+    ZSEV_AC_SET_T: 29
+  response: 7580562B0010122
