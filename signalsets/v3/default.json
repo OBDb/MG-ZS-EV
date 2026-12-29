@@ -204,7 +204,7 @@
   "signals": [
     {"id": "ZSEV_HVBAT_RANGE_RAW_GEN1", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "HV battery range count"}
   ]},
-{ "hdr": "784", "rax": "78C", "dbg": true, "cmd": {"22": "B001"}, "freq": 5, "filter": { "to": 2021 },
+{ "hdr": "784", "rax": "78C", "cmd": {"22": "B001"}, "freq": 5, "filter": { "to": 2021 }, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_AC_CHG_A_GEN1", "path": "Battery.EVCC", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "amps" }, "name": "Charging current"}
   ]},
@@ -212,7 +212,7 @@
   "signals": [
     {"id": "ZSEV_AC_CHG_A", "path": "Battery.EVCC", "fmt": { "len": 16, "max": 12697, "min": -409.6, "div": 5, "add": -409.6, "unit": "amps" }, "name": "Charging current"}
   ]},
-{ "hdr": "784", "rax": "78C", "dbg": true, "cmd": {"22": "B003"}, "freq": 60, "filter": { "to": 2021 },
+{ "hdr": "784", "rax": "78C", "cmd": {"22": "B003"}, "freq": 60, "filter": { "to": 2021 }, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_AC_CHG_A_MAX_GEN1", "path": "Battery.EVCC", "fmt": { "len": 8, "max": 63.75, "div": 4, "unit": "amps" }, "name": "Charging current limit"}
   ]},
@@ -220,11 +220,11 @@
   "signals": [
     {"id": "ZSEV_AC_CHG_A_MAX", "path": "Battery.EVCC", "fmt": { "len": 8, "max": 110, "mul": 10, "div": 23, "unit": "amps" }, "name": "Charging current limit"}
   ]},
-{ "hdr": "784", "rax": "78C", "cmd": {"22": "B00F"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
+{ "hdr": "784", "rax": "78C", "cmd": {"22": "B00F"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "ZSEV_AC_CHG_STATUS", "path": "Battery.EVCC", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Charging status code"}
   ]},
-{ "hdr": "784", "rax": "78C", "dbg": true, "cmd": {"22": "B010"}, "freq": 5, "filter": { "to": 2021 },
+{ "hdr": "784", "rax": "78C", "cmd": {"22": "B010"}, "freq": 5, "filter": { "to": 2021 }, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "ZSEV_AC_CHG_V_GEN1", "path": "Battery.EVCC", "fmt": { "len": 16, "max": 675, "div": 97, "unit": "volts" }, "name": "Charging voltage"}
   ]},

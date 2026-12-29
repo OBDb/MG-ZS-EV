@@ -1,8 +1,8 @@
 command_id: 781.789.22B042|f=-2021
 test_cases:
 - expected_values:
-    ZSEV_HBAT_V: 373.5
-  response: 7890562B04205D6
+    ZSEV_HBAT_V: 367.25
+  response: 7890562B04205BD
 - expected_values:
     ZSEV_HBAT_V: 383.75
   response: 7890562B04205FF

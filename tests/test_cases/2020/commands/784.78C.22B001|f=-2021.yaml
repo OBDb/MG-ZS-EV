@@ -1,0 +1,8 @@
+command_id: 784.78C.22B001|f=-2021
+test_cases:
+- expected_values:
+    ZSEV_AC_CHG_A_GEN1: 0.1
+  response: 78C0562B0010001
+- expected_values:
+    ZSEV_AC_CHG_A_GEN1: 0.2
+  response: 78C0562B0010002

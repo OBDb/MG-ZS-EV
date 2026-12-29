@@ -1,0 +1,5 @@
+command_id: 784.78C.22B00F
+test_cases:
+- expected_values:
+    ZSEV_AC_CHG_STATUS: 0
+  response: 78C0462B00F00

@@ -1,11 +1,11 @@
 command_id: 781.789.22B046
 test_cases:
 - expected_values:
-    ZSEV_SOC: 27.3
-  response: 7890562B0460111
+    ZSEV_SOC: 20.6
+  response: 7890562B04600CE
 - expected_values:
-    ZSEV_SOC: 51.1
-  response: 7890562B04601FF
+    ZSEV_SOC: 25.5
+  response: 7890562B04600FF
 - expected_values:
     ZSEV_SOC: 51.2
   response: 7890562B0460200
