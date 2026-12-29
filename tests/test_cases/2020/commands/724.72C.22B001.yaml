@@ -1,11 +1,11 @@
 command_id: 724.72C.22B001
 test_cases:
 - expected_values:
-    ZSEV_TP_FL: 232
-    ZSEV_TP_FR: 224
-    ZSEV_TP_RL: 248
-    ZSEV_TP_RR: 252
-  response: 72C0762B0013A383F3E
+    ZSEV_TP_FL: 212
+    ZSEV_TP_FR: 212
+    ZSEV_TP_RL: 252
+    ZSEV_TP_RR: 248
+  response: 72C0762B00135353E3F
 - expected_values:
     ZSEV_TP_FL: 232
     ZSEV_TP_FR: 224
