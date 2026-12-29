@@ -11,6 +11,9 @@ test_cases:
   response: 74D0762B01309200001
 - expected_values:
     ZSEV_UNLOCKED: 1
+  response: 74D0762B01310200001
+- expected_values:
+    ZSEV_UNLOCKED: 1
   response: 74D0762B01311110001
 - expected_values:
     ZSEV_UNLOCKED: 1

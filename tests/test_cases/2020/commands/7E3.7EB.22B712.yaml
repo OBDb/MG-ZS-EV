@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     ZSEV_CHG_A_LIMIT: 25.8
   response: 7EB0562B7120102
+- expected_values:
+    ZSEV_CHG_A_LIMIT: 58.4
+  response: 7EB0562B7120248

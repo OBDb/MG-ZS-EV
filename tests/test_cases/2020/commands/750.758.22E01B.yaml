@@ -4,5 +4,5 @@ test_cases:
     ZSEV_AAT_ATC: 6.5
   response: 7580562E01B01D1
 - expected_values:
-    ZSEV_AAT_ATC: 9.5
-  response: 7580562E01B01EF
+    ZSEV_AAT_ATC: 10.9
+  response: 7580562E01B01FD
