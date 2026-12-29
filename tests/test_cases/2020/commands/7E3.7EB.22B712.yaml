@@ -1,8 +1,11 @@
 command_id: 7E3.7EB.22B712
 test_cases:
 - expected_values:
-    ZSEV_CHG_A_LIMIT: 43
-  response: 7EB0562B71201AE
+    ZSEV_CHG_A_LIMIT: 20.2
+  response: 7EB0562B71200CA
 - expected_values:
-    ZSEV_CHG_A_LIMIT: 47.4
-  response: 7EB0562B71201DA
+    ZSEV_CHG_A_LIMIT: 24.2
+  response: 7EB0562B71200F2
+- expected_values:
+    ZSEV_CHG_A_LIMIT: 25.8
+  response: 7EB0562B7120102

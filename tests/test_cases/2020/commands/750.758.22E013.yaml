@@ -1,20 +1,14 @@
 command_id: 750.758.22E013
 test_cases:
 - expected_values:
-    ZSEV_FACE_OUTLET_T: 12.4
-  response: 7580562E01301A8
+    ZSEV_FACE_OUTLET_T: 7.9
+  response: 7580562E013017B
 - expected_values:
-    ZSEV_FACE_OUTLET_T: 12.5
-  response: 7580562E01301A9
+    ZSEV_FACE_OUTLET_T: 21
+  response: 7580562E01301FE
 - expected_values:
-    ZSEV_FACE_OUTLET_T: 12.6
-  response: 7580562E01301AA
+    ZSEV_FACE_OUTLET_T: 21.2
+  response: '7580562E0130200'
 - expected_values:
-    ZSEV_FACE_OUTLET_T: 12.7
-  response: 7580562E01301AB
-- expected_values:
-    ZSEV_FACE_OUTLET_T: 12.8
-  response: 7580562E01301AC
-- expected_values:
-    ZSEV_FACE_OUTLET_T: 12.9
-  response: 7580562E01301AD
+    ZSEV_FACE_OUTLET_T: 46.8
+  response: '7580562E0130300'

@@ -4,11 +4,5 @@ test_cases:
     ZSEV_MOTOR_COOLANT_T: 9
   response: 7EB0462B30931
 - expected_values:
-    ZSEV_MOTOR_COOLANT_T: 10
-  response: 7EB0462B30932
-- expected_values:
-    ZSEV_MOTOR_COOLANT_T: 11
-  response: 7EB0462B30933
-- expected_values:
-    ZSEV_MOTOR_COOLANT_T: 12
-  response: 7EB0462B30934
+    ZSEV_MOTOR_COOLANT_T: 20
+  response: 7EB0462B3093C
