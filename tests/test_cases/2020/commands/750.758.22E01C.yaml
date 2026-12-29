@@ -1,17 +1,14 @@
 command_id: 750.758.22E01C
 test_cases:
 - expected_values:
-    ZSEV_PTC_T: 11.6
-  response: 7580562E01C0204
+    ZSEV_PTC_T: 8.2
+  response: 7580562E01C01E2
 - expected_values:
-    ZSEV_PTC_T: 11.7
-  response: 7580562E01C0205
+    ZSEV_PTC_T: 11
+  response: 7580562E01C01FE
 - expected_values:
-    ZSEV_PTC_T: 11.8
-  response: 7580562E01C0206
+    ZSEV_PTC_T: 37.1
+  response: 7580562E01C0303
 - expected_values:
-    ZSEV_PTC_T: 11.9
-  response: 7580562E01C0207
-- expected_values:
-    ZSEV_PTC_T: 12
-  response: 7580562E01C0208
+    ZSEV_PTC_T: 62.9
+  response: 7580562E01C0405

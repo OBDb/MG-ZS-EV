@@ -1,11 +1,8 @@
 command_id: 7E3.7EB.22BA00
 test_cases:
 - expected_values:
-    ZSEV_VSS: -2.1
-  response: 7EB0562BA004D4E
-- expected_values:
-    ZSEV_VSS: 4.79
-  response: 7EB0562BA004FFF
+    ZSEV_VSS: -2.89
+  response: 7EB0562BA004CFF
 - expected_values:
     ZSEV_VSS: 48.32
   response: 7EB0562BA006100

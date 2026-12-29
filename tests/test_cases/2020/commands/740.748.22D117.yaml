@@ -1,23 +1,17 @@
 command_id: 740.748.22D117
 test_cases:
 - expected_values:
-    ZSEV_DRL: 1
-  response: 7480762D117802E0022
+    ZSEV_DRL: 0
+  response: 7480762D11700200000
 - expected_values:
     ZSEV_DRL: 1
-  response: 7480762D117802E0133
-- expected_values:
-    ZSEV_DRL: 1
-  response: 7480762D117806E0022
-- expected_values:
-    ZSEV_DRL: 1
-  response: 7480762D117806E0133
+  response: 7480762D117802E4133
 - expected_values:
     ZSEV_DRL: 1
   response: 7480762D11780EF0022
 - expected_values:
     ZSEV_DRL: 1
-  response: 7480762D117812E08A2
+  response: 7480762D117816E09B3
 - expected_values:
     ZSEV_DRL: 1
-  response: 7480762D117816E09B3
+  response: 7480762D117822E0573

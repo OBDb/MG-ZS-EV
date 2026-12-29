@@ -4,5 +4,5 @@ test_cases:
     ZSEV_ODO_VCU: 135526
   response: 7EB0662E101021166
 - expected_values:
-    ZSEV_ODO_VCU: 135565
-  response: 7EB0662E10102118D
+    ZSEV_ODO_VCU: 135641
+  response: 7EB0662E1010211D9

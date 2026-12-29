@@ -1,8 +1,8 @@
 command_id: 785.78D.22B025
 test_cases:
 - expected_values:
-    ZSEV_DCDC_LOAD: 10.25
-  response: 78D0562B0250029
+    ZSEV_DCDC_LOAD: 0
+  response: 78D0562B0250000
 - expected_values:
     ZSEV_DCDC_LOAD: 22.75
   response: 78D0562B025005B
