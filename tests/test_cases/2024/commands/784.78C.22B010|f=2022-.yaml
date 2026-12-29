@@ -4,6 +4,9 @@ test_cases:
     ZSEV_AC_CHG_V: 0
   response: 78C0562B0100000
 - expected_values:
+    ZSEV_AC_CHG_V: 221.97849
+  response: 78C0562B01050A4
+- expected_values:
     ZSEV_AC_CHG_V: 221.98925
   response: 78C0562B01050A5
 - expected_values:
